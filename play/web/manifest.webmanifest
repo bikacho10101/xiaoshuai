@@ -1,0 +1,17 @@
+{
+  "name": "小帅象棋",
+  "short_name": "小帅象棋",
+  "description": "战国闯关，轻松学会中国象棋",
+  "lang": "zh-CN",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EDF1EA",
+  "theme_color": "#EDF1EA",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
